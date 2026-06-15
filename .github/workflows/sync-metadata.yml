@@ -1,4 +1,4 @@
-name: Sync metadata from GitLab
+name: Sync Teams Metadata
 
 on:
   schedule:
