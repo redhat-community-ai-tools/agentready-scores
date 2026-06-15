@@ -1,0 +1,13 @@
+org: codeready-toolchain
+repos:
+- api
+- argocd-mcp-server
+- devsandbox-dashboard
+- host-operator
+- member-operator
+- registration-service
+- tarsy
+- tarsy-bot
+- toolchain-cicd
+- toolchain-common
+- toolchain-e2e

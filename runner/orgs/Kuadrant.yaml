@@ -1,0 +1,12 @@
+org: Kuadrant
+repos:
+- authorino
+- authorino-operator
+- dns-operator
+- kuadrant
+- kuadrant-operator
+- limitador
+- limitador-operator
+- mcp-gateway
+- testsuite
+- wash-shim

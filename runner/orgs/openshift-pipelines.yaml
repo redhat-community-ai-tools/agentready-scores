@@ -1,0 +1,8 @@
+org: openshift-pipelines
+repos:
+- console-plugin
+- manual-approval-gate
+- opc
+- pipelines-as-code
+- release-tests
+- tekton-caches

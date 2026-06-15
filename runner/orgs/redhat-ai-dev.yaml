@@ -1,0 +1,17 @@
+org: redhat-ai-dev
+repos:
+- ai-lab-app
+- ai-lab-samples
+- ai-lab-template
+- ai-rhdh-installer
+- ai-rolling-demo-gitops
+- developer-lightspeed-evaluation
+- lightspeed-configs
+- llama-stack-agentic-sample-rag-content
+- model-catalog-bridge
+- model-catalog-generator
+- ollama-ubi
+- rhdh-ai-install
+- rhdh-rag-content
+- rhdh-vector-stores
+- rosa-gitops

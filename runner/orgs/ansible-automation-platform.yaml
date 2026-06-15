@@ -1,0 +1,5 @@
+org: ansible-automation-platform
+repos:
+- aap-eda-controller
+- ansible-portal-chart
+- galaxy_ng

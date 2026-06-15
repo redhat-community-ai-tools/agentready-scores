@@ -1,0 +1,13 @@
+org: kubevirt
+repos:
+- cluster-network-addons-operator
+- containerized-data-importer
+- enhancements
+- hostpath-provisioner
+- hostpath-provisioner-operator
+- hyperconverged-cluster-operator
+- kubevirt
+- monitoring
+- must-gather
+- project-infra
+- ssp-operator

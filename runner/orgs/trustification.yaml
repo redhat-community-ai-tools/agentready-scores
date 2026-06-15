@@ -1,0 +1,5 @@
+org: trustification
+repos:
+- trusted-profile-analyzer-ansible
+- trusted-profile-analyzer-operator
+- trusted-profile-analyzer-operator-fbc

@@ -1,0 +1,11 @@
+org: konveyor
+repos:
+- analyzer-lsp
+- editor-extensions
+- java-analyzer-bundle
+- kai
+- kantra
+- operator
+- tackle2-addon
+- tackle2-hub
+- tackle2-ui

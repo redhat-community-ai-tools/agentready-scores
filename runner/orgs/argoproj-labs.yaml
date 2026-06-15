@@ -1,0 +1,6 @@
+org: argoproj-labs
+repos:
+- argo-rollouts-manager
+- argocd-agent
+- argocd-image-updater
+- argocd-operator

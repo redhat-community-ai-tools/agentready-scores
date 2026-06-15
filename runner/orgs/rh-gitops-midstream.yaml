@@ -1,0 +1,5 @@
+org: rh-gitops-midstream
+repos:
+- catalog
+- dex
+- release

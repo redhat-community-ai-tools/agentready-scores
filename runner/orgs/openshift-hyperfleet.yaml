@@ -1,0 +1,19 @@
+org: openshift-hyperfleet
+repos:
+- adapter-landing-zone
+- adapter-pull-secret
+- adapter-validation-gcp
+- architecture
+- hyperfleet-adapter
+- hyperfleet-api
+- hyperfleet-broker
+- hyperfleet-chart
+- hyperfleet-claude-plugins
+- hyperfleet-credential-provider
+- hyperfleet-e2e
+- hyperfleet-infra
+- hyperfleet-logger
+- hyperfleet-release
+- hyperfleet-sentinel
+- registry-credentials-service
+- status-reporter

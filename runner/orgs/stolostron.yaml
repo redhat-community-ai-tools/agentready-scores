@@ -1,0 +1,21 @@
+org: stolostron
+repos:
+- acm-mce-operator-catalogs
+- acm-operator-bundle
+- backplane-must-gather
+- backplane-operator
+- cluster-permission
+- cluster-proxy
+- cluster-proxy-addon
+- clusterlifecycle-state-metrics
+- console
+- discovery
+- installer-dev-tools
+- klusterlet-addon-controller
+- managed-serviceaccount
+- managedcluster-import-controller
+- mce-operator-bundle
+- multicloud-operators-foundation
+- multiclusterhub-operator
+- ocm
+- release

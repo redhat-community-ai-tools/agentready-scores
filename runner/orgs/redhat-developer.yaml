@@ -1,0 +1,18 @@
+org: redhat-developer
+repos:
+- gitops-console-plugin
+- gitops-operator
+- podman-desktop-hummingbird-ext
+- podman-desktop-image-checker-openshift-ext
+- podman-desktop-redhat-account-ext
+- podman-desktop-rhel-ext
+- podman-desktop-sandbox-ext
+- rhdh
+- rhdh-chart
+- rhdh-cli
+- rhdh-local
+- rhdh-must-gather
+- rhdh-operator
+- rhdh-plugin-export-overlays
+- rhdh-plugins
+- vscode-java

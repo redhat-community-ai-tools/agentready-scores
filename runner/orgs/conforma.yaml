@@ -1,0 +1,30 @@
+org: conforma
+repos:
+- action-validate-image
+- build-definitions
+- claude-skills
+- cli
+- community
+- config
+- conforma.github.io
+- crds
+- demos
+- github-workflows
+- go-containerregistry
+- go-gather
+- golden-container
+- hacks
+- hooks
+- infra-deployments
+- infra-deployments-ci
+- knative-service
+- policy
+- policy-builder
+- pr-agent-settings
+- pr-size-label-action
+- review-rot
+- step-actions
+- tekton-catalog
+- user-guide
+exclude:
+- .github

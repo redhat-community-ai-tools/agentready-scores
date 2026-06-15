@@ -1,0 +1,8 @@
+org: redhat-openshift-builds
+repos:
+- catalog
+- operator
+- release
+- samples
+- shipwright-io
+- strategy-catalog

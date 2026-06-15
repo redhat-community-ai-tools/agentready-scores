@@ -1,0 +1,22 @@
+org: ansible
+repos:
+- ansible-backstage-plugins
+- ansible-compat
+- ansible-creator
+- ansible-dev-environment
+- ansible-dev-tools
+- ansible-lint
+- ansible-navigator
+- ansible-ui
+- awx
+- awx-operator
+- eda-server
+- galaxy_ng
+- jewel
+- metrics-service
+- metrics-utility
+- molecule
+- pytest-ansible
+- receptor
+- tox-ansible
+- vscode-ansible

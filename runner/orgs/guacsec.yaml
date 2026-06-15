@@ -1,0 +1,10 @@
+org: guacsec
+repos:
+- trustify
+- trustify-da-api-spec
+- trustify-helm-charts
+- trustify-mcp
+- trustify-release-tools
+- trustify-scale-test-runs
+- trustify-scale-testing
+- trustify-ui

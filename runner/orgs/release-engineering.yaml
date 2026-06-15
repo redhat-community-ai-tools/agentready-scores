@@ -1,0 +1,22 @@
+org: release-engineering
+repos:
+- cdn-definitions
+- cloudimg
+- cts
+- exodus-gw
+- exodus-lambda
+- exodus-rsync
+- kobo
+- productmd
+- pubtools
+- pubtools-ami
+- pubtools-exodus
+- pubtools-pulp
+- pubtools-pulplib
+- pushcollector
+- pushsource
+- python-fastpurge
+- repo-autoindex
+- ubi-config
+- ubi-manifest
+- ubi-population-tool

@@ -1,0 +1,17 @@
+org: podman-desktop
+repos:
+- e2e
+- extension-bootc
+- extension-compose
+- extension-github
+- extension-grype
+- extension-kind
+- extension-kubernetes-contexts
+- extension-kubernetes-dashboard
+- extension-layers-explorer
+- extension-minikube
+- extension-pack-kubernetes
+- extension-podman-quadlet
+- extension-postgresql
+- podman-desktop
+- podman-desktop-catalog

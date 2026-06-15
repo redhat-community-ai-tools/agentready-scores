@@ -1,0 +1,6 @@
+org: shipwright-io
+repos:
+- build
+- cli
+- operator
+- triggers

@@ -1,0 +1,4 @@
+org: eclipse-che
+repos:
+- che-dashboard
+- che-operator

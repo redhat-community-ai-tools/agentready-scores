@@ -1,0 +1,5 @@
+org: redhat-openshift-ecosystem
+repos:
+- opct
+- operator-pipelines
+- provider-certification-plugins

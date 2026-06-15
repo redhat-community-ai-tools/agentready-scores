@@ -1,0 +1,6 @@
+org: containers
+repos:
+- podman
+- podman-desktop-extension-ai-lab
+- podman-desktop-extension-ai-lab-playground-images
+- podman.io

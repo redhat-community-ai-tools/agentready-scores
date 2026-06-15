@@ -1,0 +1,16 @@
+org: tektoncd
+repos:
+- actions
+- catalog
+- catlin
+- chains
+- cli
+- community
+- hub
+- mcp-server
+- operator
+- pipeline
+- plumbing
+- pruner
+- results
+- triggers

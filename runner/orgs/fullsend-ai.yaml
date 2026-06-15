@@ -1,0 +1,6 @@
+org: fullsend-ai
+repos:
+- experiments
+- fullsend
+exclude:
+- .fullsend

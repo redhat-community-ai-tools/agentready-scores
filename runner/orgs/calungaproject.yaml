@@ -1,0 +1,5 @@
+org: calungaproject
+repos:
+- index
+- plumbing
+- wheel-patcher

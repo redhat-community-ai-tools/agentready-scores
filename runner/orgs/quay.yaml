@@ -1,0 +1,5 @@
+org: quay
+repos:
+- quay
+- quay-operator
+- quay-tests

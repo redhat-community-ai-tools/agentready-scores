@@ -1,0 +1,4 @@
+org: argoproj
+repos:
+- argo-cd
+- argo-rollouts

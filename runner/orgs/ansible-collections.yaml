@@ -1,0 +1,3 @@
+org: ansible-collections
+repos:
+- community.aws

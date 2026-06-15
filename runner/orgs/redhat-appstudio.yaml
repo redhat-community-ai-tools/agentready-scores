@@ -1,0 +1,11 @@
+org: redhat-appstudio
+repos:
+- dora-metrics
+- helmet
+- infra-common-deployments
+- infra-deployments
+- o11y
+- tsf-cli
+- tssc-cli
+- tssc-dev-multi-ci
+- tssc-test
