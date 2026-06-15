@@ -26,7 +26,7 @@ jobs:
           QUAY_PASSWORD: ${{ secrets.QUAY_PASSWORD }}
         run: |
           oras login -u "$QUAY_USERNAME" -p "$QUAY_PASSWORD" quay.io
-          oras pull quay.io/dprod/agentready-metadata:latest
+          oras pull quay.io/dprod/teams-metadata:latest
           echo "Pulled metadata files:"
           ls -la teams.json products.json orgs.json
 
