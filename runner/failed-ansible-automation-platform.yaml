@@ -1,0 +1,6 @@
+# Failed repos from 2026-06-15T12:48:36.739013+00:00
+org: ansible-automation-platform
+repos:
+- galaxy_ng
+- ansible-portal-chart
+- aap-eda-controller

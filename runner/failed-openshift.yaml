@@ -1,0 +1,17 @@
+# Failed repos from 2026-06-15T13:01:41.225121+00:00
+org: openshift
+repos:
+- external-secrets-operator
+- cert-manager-operator
+- console
+- cluster-cloud-controller-manager-operator
+- api
+- machine-api-provider-aws
+- ocp-release-operator-sdk
+- machine-api-operator
+- rosa
+- hypershift
+- microshift
+- origin
+- release
+- vcf-migration-operator
