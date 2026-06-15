@@ -6,7 +6,9 @@ repos:
 - exodus-gw
 - exodus-lambda
 - exodus-rsync
+- greenwave
 - kobo
+- product-listings-manager
 - productmd
 - pubtools
 - pubtools-ami
@@ -17,6 +19,10 @@ repos:
 - pushsource
 - python-fastpurge
 - repo-autoindex
+- resultsdb
+- resultsdb_frontend
+- retasc
 - ubi-config
 - ubi-manifest
 - ubi-population-tool
+- waiverdb

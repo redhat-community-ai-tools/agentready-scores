@@ -1,0 +1,5 @@
+org: terraform-redhat
+repos:
+- terraform-provider-rhcs
+- terraform-rhcs-rosa-classic
+- terraform-rhcs-rosa-hcp

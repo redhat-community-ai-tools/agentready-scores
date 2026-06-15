@@ -1,0 +1,3 @@
+org: openshift-online
+repos:
+- ocm-cli

@@ -1,0 +1,5 @@
+org: devfile
+repos:
+- developer-images
+- devworkspace-generator
+- devworkspace-operator

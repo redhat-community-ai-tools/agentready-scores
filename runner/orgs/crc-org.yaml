@@ -1,5 +1,10 @@
 org: crc-org
 repos:
+- admin-helper
 - crc
 - crc-extension
+- crc-trigger
+- macadam
 - macadam.js
+- snc
+- vfkit

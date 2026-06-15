@@ -1,5 +1,8 @@
 org: redhat-developer
 repos:
+- devspaces-gateway-plugin
+- devspaces-remote-ssh
+- devspaces-toolbox-plugin
 - gitops-console-plugin
 - gitops-operator
 - podman-desktop-hummingbird-ext
@@ -15,4 +18,7 @@ repos:
 - rhdh-operator
 - rhdh-plugin-export-overlays
 - rhdh-plugins
-- vscode-java
+- vscode-openshift-tools
+- web-terminal-exec
+- web-terminal-operator
+- web-terminal-tooling

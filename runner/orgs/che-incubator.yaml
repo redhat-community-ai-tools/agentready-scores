@@ -1,0 +1,6 @@
+org: che-incubator
+repos:
+- che-code
+- chectl
+- configbump
+- jetbrains-ide-dev-server

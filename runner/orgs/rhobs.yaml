@@ -1,0 +1,4 @@
+org: rhobs
+repos:
+- rhobs-synthetics-agent
+- rhobs-synthetics-api

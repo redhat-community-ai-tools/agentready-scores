@@ -1,4 +1,7 @@
 org: eclipse-che
 repos:
+- che
 - che-dashboard
+- che-machine-exec
 - che-operator
+- che-server
