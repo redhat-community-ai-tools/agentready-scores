@@ -1,5 +1,15 @@
 org: ansible-automation-platform
 repos:
 - aap-eda-controller
+- aap-mcp-server
+- aap-mcp-server-container
+- aap-rag-content
+- ai-base-container
+- ansible-chatbot-stack
+- ansible-lightspeed-chatbot-container
+- ansible-lightspeed-container
+- ansible-lightspeed-operator-container
+- ansible-lightspeed-operator-source
 - ansible-portal-chart
+- ansible-wisdom-service
 - galaxy_ng
