@@ -27,7 +27,7 @@ jobs:
             -e QUAY_USERNAME -e QUAY_PASSWORD \
             -v "$PWD:/workspace" -w /workspace \
             quay.io/konflux-ci/oras:latest \
-            -c 'echo "$QUAY_PASSWORD" | oras login -u "$QUAY_USERNAME" --password-stdin quay.io && oras pull quay.io/dprod/teams-metadata:latest'
+            -c 'export DOCKER_CONFIG=/workspace/.docker && echo "$QUAY_PASSWORD" | oras login -u "$QUAY_USERNAME" --password-stdin quay.io && oras pull quay.io/dprod/teams-metadata:latest && rm -rf /workspace/.docker'
           echo "Pulled metadata files:"
           ls -la teams.json products.json orgs.json
 
