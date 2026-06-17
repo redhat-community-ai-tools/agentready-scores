@@ -23,6 +23,7 @@ jobs:
           QUAY_PASSWORD: ${{ secrets.QUAY_PASSWORD }}
         run: |
           docker run --rm --entrypoint sh \
+            --user "$(id -u):$(id -g)" \
             -e QUAY_USERNAME -e QUAY_PASSWORD \
             -v "$PWD:/workspace" -w /workspace \
             quay.io/konflux-ci/oras:latest \
