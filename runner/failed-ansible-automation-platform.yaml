@@ -1,6 +1,16 @@
-# Failed repos from 2026-06-15T12:48:36.739013+00:00
+# Failed repos from 2026-06-17T15:01:04.420090+00:00
 org: ansible-automation-platform
 repos:
-- galaxy_ng
-- ansible-portal-chart
+- aap-mcp-server-container
+- ai-base-container
+- aap-mcp-server
+- aap-rag-content
 - aap-eda-controller
+- ansible-chatbot-stack
+- ansible-lightspeed-chatbot-container
+- ansible-lightspeed-operator-source
+- ansible-lightspeed-container
+- ansible-lightspeed-operator-container
+- ansible-portal-chart
+- ansible-wisdom-service
+- galaxy_ng
