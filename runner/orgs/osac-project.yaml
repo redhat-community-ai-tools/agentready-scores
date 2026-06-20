@@ -1,0 +1,10 @@
+org: osac-project
+repos:
+- enhancement-proposals
+- fulfillment-service
+- osac-aap
+- osac-installer
+- osac-operator
+- osac-test-infra
+- osac-ui
+- osac-workspace

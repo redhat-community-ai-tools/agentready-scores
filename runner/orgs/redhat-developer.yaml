@@ -18,6 +18,7 @@ repos:
 - rhdh-operator
 - rhdh-plugin-export-overlays
 - rhdh-plugins
+- vscode-java
 - vscode-openshift-tools
 - web-terminal-exec
 - web-terminal-operator
